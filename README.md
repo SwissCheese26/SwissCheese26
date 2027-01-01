@@ -67,6 +67,23 @@
 
 <br/>
 
+### Now <sub>(private, work in progress)</sub>
+
+<table>
+<tr>
+<td width="33%"><img src="./assets/now/livingbiom.jpg" width="100%" /></td>
+<td width="33%"><img src="./assets/now/carscope.jpg" width="100%" /></td>
+<td width="33%"><img src="./assets/now/hohenfalk.jpg" width="100%" /></td>
+</tr>
+<tr>
+<td valign="top"><strong>LivingBiom</strong><br/>Browser god-game — an island ecosystem sim: forests, wildlife, settlers from 1550 onward, everything reacting to everything else.</td>
+<td valign="top"><strong>CarScope</strong><br/>3D browser racing game built with Three.js — eleven fictional cars, full interiors, engine bays, tuning, career mode.</td>
+<td valign="top"><strong>Hohenfalk</strong><br/>First-person browser game — a crime/horror story unfolding in a half-timbered Black Forest town.</td>
+</tr>
+</table>
+
+<br/>
+
 ### Recent Work <sub>(last ~4 months)</sub>
 
 | Project | Description |
