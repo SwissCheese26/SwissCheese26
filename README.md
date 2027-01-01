@@ -48,6 +48,20 @@
 
 <br/>
 
+### 🕓 Recent Work *(last ~4 months)*
+
+| Project | Was es ist |
+|---|---|
+| [**engine-sandbox**](https://github.com/SwissCheese26/engine-sandbox) · *Prüfzelle* | Motor-Baukasten-Simulator: Zylinder, Bohrung, Verdichtung, Turbo etc. physikalisch simuliert, inkl. Sound |
+| [**GoldenPlayer**](https://github.com/SwissCheese26/GoldenPlayer) | 90s/2000er-Style Musik-Player (Electron): Streaming + lokale Dateien, Winamp-artige UI, 10-Band-EQ, Butterchurn-Visualizer |
+| [**spotibar-mod**](https://github.com/SwissCheese26/spotibar-mod) | Gemoddetes Rainmeter-Widget SpotiBar: breiter, größeres Cover, Shuffle-Button |
+| [**BeerCreator**](https://github.com/SwissCheese26/BeerCreator) | Bier-Rezept-Rechner als Electron-Desktop-App, live berechnete IBU/Farbe/Stammwürze |
+| [**trappisten-karte**](https://github.com/SwissCheese26/trappisten-karte) · *TrappistStudy* | Interaktive Karte aller Trappisten-Brauereien mit Geschichte, Abteien, Bieren |
+| [**DataConverter**](https://github.com/SwissCheese26/DataConverter) | 🚧 früher Prototyp |
+| [**taskPercent**](https://github.com/SwissCheese26/taskPercent) | 🚧 früher Prototyp |
+
+<br/>
+
 ### 🔗 Connect with me
 
 <p align="left">
@@ -70,7 +84,7 @@
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=SwissCheese26&color=8b0000&style=for-the-badge&label=PROFILE+VIEWS&labelColor=000000)
+![Profile views](https://komarev.com/ghpvc/?username=SwissCheese26&color=8b0000&style=for-the-badge&label=PROFILE+VIEWS+SINCE+2027&labelColor=000000)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:8b0000&height=120&section=footer" width="100%" />
 
