@@ -2,22 +2,24 @@
 
 <img src="./assets/header-horror.svg" width="100%" />
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=FF1A1A&center=true&vCenter=true&width=600&lines=Coding+3.5y+and+counting...;Building+TrappistStudy+%F0%9F%8C%8D;Currently+learning+Electron+%26+Three.JS;Ask+me+about+Cheese%2C+Beer%2C+Music" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=22&pause=1000&color=FF1A1A&center=true&vCenter=true&width=600&lines=Coding+3.5y+and+counting...;Building+TrappistStudy;Currently+learning+Electron+%26+Three.JS;Ask+me+about+Cheese%2C+Beer%2C+Music" alt="Typing SVG" />
 
 </div>
 
 <br/>
 
-- 🌍 &nbsp;I'm based in **Germany**
-- 🖥️ &nbsp;See my portfolio at [reznikov.website](http://reznikov.website) *(contact me for password)*
-- ✉️ &nbsp;You can contact me at [bwb.reznikov@gmail.com](mailto:bwb.reznikov@gmail.com)
-- 🚀 &nbsp;I'm currently working on [TrappistStudy](http://trappist.study)
-- 🧠 &nbsp;I'm currently learning **Electron** & **Three.JS**
-- 💬 &nbsp;Ask me about **Cheese, Beer, Music**
+<table>
+<tr><td width="160"><strong>Location</strong></td><td>Germany</td></tr>
+<tr><td><strong>Portfolio</strong></td><td><a href="http://reznikov.website">reznikov.website</a> <em>(contact me for password)</em></td></tr>
+<tr><td><strong>Contact</strong></td><td><a href="mailto:bwb.reznikov@gmail.com">bwb.reznikov@gmail.com</a></td></tr>
+<tr><td><strong>Building</strong></td><td><a href="http://trappist.study">TrappistStudy</a></td></tr>
+<tr><td><strong>Learning</strong></td><td>Electron, Three.js</td></tr>
+<tr><td><strong>Talk to me about</strong></td><td>Cheese, Beer, Music</td></tr>
+</table>
 
 <br/>
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p align="left">
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a>
@@ -48,35 +50,35 @@
 
 <br/>
 
-### 🕓 Recent Work *(last ~4 months)*
+### Recent Work <sub>(last ~4 months)</sub>
 
-| Project | Was es ist |
+| Project | Description |
 |---|---|
-| [**engine-sandbox**](https://github.com/SwissCheese26/engine-sandbox) · *Prüfzelle* | Motor-Baukasten-Simulator: Zylinder, Bohrung, Verdichtung, Turbo etc. physikalisch simuliert, inkl. Sound |
-| [**GoldenPlayer**](https://github.com/SwissCheese26/GoldenPlayer) | 90s/2000er-Style Musik-Player (Electron): Streaming + lokale Dateien, Winamp-artige UI, 10-Band-EQ, Butterchurn-Visualizer |
-| [**spotibar-mod**](https://github.com/SwissCheese26/spotibar-mod) | Gemoddetes Rainmeter-Widget SpotiBar: breiter, größeres Cover, Shuffle-Button |
-| [**BeerCreator**](https://github.com/SwissCheese26/BeerCreator) | Bier-Rezept-Rechner als Electron-Desktop-App, live berechnete IBU/Farbe/Stammwürze |
-| [**trappisten-karte**](https://github.com/SwissCheese26/trappisten-karte) · *TrappistStudy* | Interaktive Karte aller Trappisten-Brauereien mit Geschichte, Abteien, Bieren |
-| [**DataConverter**](https://github.com/SwissCheese26/DataConverter) | 🚧 früher Prototyp |
-| [**taskPercent**](https://github.com/SwissCheese26/taskPercent) | 🚧 früher Prototyp |
+| [**engine-sandbox**](https://github.com/SwissCheese26/engine-sandbox) | Engine-building simulator — cylinders, bore, compression, turbo, simulated physically, with sound |
+| [**GoldenPlayer**](https://github.com/SwissCheese26/GoldenPlayer) | 90s/2000s-style music player (Electron) — streaming + local files, Winamp-style UI, 10-band EQ, live visualizer |
+| [**spotibar-mod**](https://github.com/SwissCheese26/spotibar-mod) | Modded Rainmeter widget (SpotiBar) — wider, bigger cover art, shuffle button |
+| [**BeerCreator**](https://github.com/SwissCheese26/BeerCreator) | Beer recipe calculator (Electron) — live IBU, color and gravity calculations |
+| [**trappisten-karte**](https://github.com/SwissCheese26/trappisten-karte) | Interactive map of Trappist breweries — history, abbeys, beers *(TrappistStudy)* |
+| [**DataConverter**](https://github.com/SwissCheese26/DataConverter) | Early-stage prototype |
+| [**taskPercent**](https://github.com/SwissCheese26/taskPercent) | Early-stage prototype |
 
 <br/>
 
-### 🔗 Connect with me
+### Connect
 
 <p align="left">
 <a href="https://www.github.com/SwissCheese26" target="_blank" rel="noreferrer">
-<img src="https://img.shields.io/github/followers/SwissCheese26?logo=github&style=for-the-badge&color=10b981&labelColor=7f1d1d" alt="GitHub followers" />
+<img src="https://img.shields.io/github/followers/SwissCheese26?logo=github&style=for-the-badge&color=8b0000&labelColor=000000" alt="GitHub followers" />
 </a>
 </p>
 
 <br/>
 
-### 📌 Featured Project
+### Featured Project
 
 <p align="left">
 <a href="https://github.com/SwissCheese26/trappisten-karte" target="_blank" rel="noreferrer">
-<img src="https://img.shields.io/badge/TrappistStudy-trappisten--karte-10b981?style=for-the-badge&logo=github&logoColor=white&labelColor=7f1d1d" alt="trappisten-karte" />
+<img src="https://img.shields.io/badge/TrappistStudy-trappisten--karte-8b0000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="trappisten-karte" />
 </a>
 </p>
 

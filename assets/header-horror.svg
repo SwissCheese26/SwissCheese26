@@ -55,8 +55,8 @@
   </text>
 
   <text x="50%" y="66%" text-anchor="middle" font-family="Consolas, 'Courier New', monospace"
-        font-size="18" letter-spacing="3" fill="#bdbdbd" opacity="0.85">
-    CROSSPLAT &#8226; WEB &#8226; .NET DEVELOPER
+        font-size="16" letter-spacing="2" fill="#bdbdbd" opacity="0.85">
+    CROSSPLATFORM &#8226; WEB &#8226; .NET DEVELOPER
   </text>
 
   <rect x="0" y="0" width="1200" height="260" fill="#000000" opacity="0">
