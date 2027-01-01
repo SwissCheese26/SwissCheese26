@@ -1,0 +1,65 @@
+<svg width="100%" height="260" viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#ff1a1a" stop-opacity="0.55">
+        <animate attributeName="stop-opacity" values="0.25;0.6;0.2;0.5;0.25" dur="4s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="45%" stop-color="#8b0000" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="noise">
+        <animate attributeName="baseFrequency" values="0.9;0.75;0.95;0.85;0.9" dur="1.2s" repeatCount="indefinite" />
+      </feTurbulence>
+      <feColorMatrix in="noise" type="matrix"
+        values="0 0 0 0 1
+                0 0 0 0 0
+                0 0 0 0 0
+                0 0 0 0.05 0" />
+    </filter>
+
+    <filter id="glitch">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#ff0000" flood-opacity="0.8" />
+    </filter>
+
+    <linearGradient id="dripGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff0000" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#ff0000" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" fill="#050505" />
+  <rect width="1200" height="260" fill="url(#glow)" />
+  <rect width="1200" height="260" filter="url(#noise)" opacity="0.5" />
+
+  <g>
+    <rect x="70" y="0" width="3" height="55" fill="url(#dripGrad)">
+      <animate attributeName="height" values="20;70;20" dur="3.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="260" y="0" width="2" height="40" fill="url(#dripGrad)">
+      <animate attributeName="height" values="15;60;15" dur="4.1s" repeatCount="indefinite" />
+    </rect>
+    <rect x="910" y="0" width="3" height="50" fill="url(#dripGrad)">
+      <animate attributeName="height" values="25;80;25" dur="3.7s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1100" y="0" width="2" height="35" fill="url(#dripGrad)">
+      <animate attributeName="height" values="10;55;10" dur="2.9s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <text x="50%" y="48%" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif"
+        font-size="64" font-weight="bold" fill="#ff1a1a" letter-spacing="6" filter="url(#glitch)">
+    ARTHUR
+    <animate attributeName="opacity" values="1;0.85;1;0.4;1;0.95;1" dur="3.6s" repeatCount="indefinite" />
+  </text>
+
+  <text x="50%" y="66%" text-anchor="middle" font-family="Consolas, 'Courier New', monospace"
+        font-size="18" letter-spacing="3" fill="#bdbdbd" opacity="0.85">
+    CROSSPLAT &#8226; WEB &#8226; .NET DEVELOPER
+  </text>
+
+  <rect x="0" y="0" width="1200" height="260" fill="#000000" opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0.12;0;0;0;0;0.08;0" dur="2.4s" repeatCount="indefinite" />
+  </rect>
+</svg>
